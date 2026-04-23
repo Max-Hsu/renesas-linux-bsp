@@ -202,6 +202,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x0>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_0>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -212,7 +213,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_0>;
-			numa-node-id = <0x0>;
+			numa-node-id = <0>; 
 
 			L2_CA720_0: l2-cache-controller-0 {
 				compatible = "cache";
@@ -230,6 +231,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x100>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_1>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -240,7 +242,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_1>;
-			numa-node-id = <0x1>;
+			numa-node-id = <0>; 
 
 			L2_CA720_1: l2-cache-controller-1 {
 				compatible = "cache";
@@ -258,6 +260,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x200>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_2>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -268,7 +271,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_2>;
-			numa-node-id = <0x2>;
+			numa-node-id = <1>; 
 
 			L2_CA720_2: l2-cache-controller-2 {
 				compatible = "cache";
@@ -286,6 +289,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x300>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_3>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -296,7 +300,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_3>;
-			numa-node-id = <0x3>;
+			numa-node-id = <1>; 
 
 			L2_CA720_3: l2-cache-controller-3 {
 				compatible = "cache";
@@ -314,6 +318,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x10000>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_4>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -324,6 +329,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_4>;
+			numa-node-id = <2>; 
 
 			L2_CA720_4: l2-cache-controller-4 {
 				compatible = "cache";
@@ -341,6 +347,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x10100>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_5>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -351,6 +358,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_5>;
+			numa-node-id = <2>;
 
 			L2_CA720_5: l2-cache-controller-5 {
 				compatible = "cache";
@@ -368,6 +376,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x10200>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_6>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -378,6 +387,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_6>;
+			numa-node-id = <3>;
 
 			L2_CA720_6: l2-cache-controller-6 {
 				compatible = "cache";
@@ -395,6 +405,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x10300>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_7>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -405,6 +416,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_7>;
+			numa-node-id = <3>;
 
 			L2_CA720_7: l2-cache-controller-7 {
 				compatible = "cache";
@@ -422,6 +434,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x20000>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_8>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -432,7 +445,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_8>;
-			numa-node-id = <0x4>;
+			numa-node-id = <4>;
 
 			L2_CA720_8: l2-cache-controller-8 {
 				compatible = "cache";
@@ -450,6 +463,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x20100>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_9>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -460,7 +474,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_9>;
-			numa-node-id = <0x5>;
+			numa-node-id = <4>;
 
 			L2_CA720_9: l2-cache-controller-9 {
 				compatible = "cache";
@@ -478,6 +492,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x20200>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_10>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -488,7 +503,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_10>;
-			numa-node-id = <0x6>;
+			numa-node-id = <5>;
 
 			L2_CA720_10: l2-cache-controller-10 {
 				compatible = "cache";
@@ -506,6 +521,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x20300>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_11>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -516,7 +532,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_11>;
-			numa-node-id = <0x7>;
+			numa-node-id = <5>;
 
 			L2_CA720_11: l2-cache-controller-11 {
 				compatible = "cache";
@@ -534,6 +550,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x30000>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_12>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -544,6 +561,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_12>;
+			numa-node-id = <6>;
 
 			L2_CA720_12: l2-cache-controller-12 {
 				compatible = "cache";
@@ -561,6 +579,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x30100>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_13>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -571,6 +590,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_13>;
+			numa-node-id = <6>;
 
 			L2_CA720_13: l2-cache-controller-13 {
 				compatible = "cache";
@@ -588,6 +608,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x30200>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_14>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -598,6 +619,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_14>;
+			numa-node-id = <7>;
 
 			L2_CA720_14: l2-cache-controller-14 {
 				compatible = "cache";
@@ -615,6 +637,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x30300>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_15>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -625,6 +648,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_15>;
+			numa-node-id = <7>;
 
 			L2_CA720_15: l2-cache-controller-15 {
 				compatible = "cache";
@@ -642,6 +666,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x40000>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_16>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -652,6 +677,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_16>;
+			numa-node-id = <8>;
 
 			L2_CA720_16: l2-cache-controller-16 {
 				compatible = "cache";
@@ -669,6 +695,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x40100>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_17>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -679,6 +706,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_17>;
+			numa-node-id = <8>;
 
 			L2_CA720_17: l2-cache-controller-17 {
 				compatible = "cache";
@@ -696,6 +724,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x40200>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_18>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -706,6 +735,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_18>;
+			numa-node-id = <9>;
 
 			L2_CA720_18: l2-cache-controller-18 {
 				compatible = "cache";
@@ -723,6 +753,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x40300>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_19>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -733,6 +764,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_19>;
+			numa-node-id = <9>;
 
 			L2_CA720_19: l2-cache-controller-19 {
 				compatible = "cache";
@@ -750,6 +782,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x50000>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_20>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -760,6 +793,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_20>;
+			numa-node-id = <10>;
 
 			L2_CA720_20: l2-cache-controller-20 {
 				compatible = "cache";
@@ -777,6 +811,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x50100>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_21>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -787,6 +822,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_21>;
+			numa-node-id = <10>;
 
 			L2_CA720_21: l2-cache-controller-21 {
 				compatible = "cache";
@@ -804,6 +840,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x50200>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_22>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -814,6 +851,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_22>;
+			numa-node-id = <11>;
 
 			L2_CA720_22: l2-cache-controller-22 {
 				compatible = "cache";
@@ -831,6 +869,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x50300>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_23>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -841,6 +880,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_23>;
+			numa-node-id = <11>;
 
 			L2_CA720_23: l2-cache-controller-23 {
 				compatible = "cache";
@@ -858,6 +898,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x60000>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_24>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -868,6 +909,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_24>;
+			numa-node-id = <12>;
 
 			L2_CA720_24: l2-cache-controller-24 {
 				compatible = "cache";
@@ -885,6 +927,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x60100>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_25>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -895,6 +938,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_25>;
+			numa-node-id = <12>;
 
 			L2_CA720_25: l2-cache-controller-25 {
 				compatible = "cache";
@@ -912,6 +956,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x60200>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_26>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -922,6 +967,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_26>;
+			numa-node-id = <13>;
 
 			L2_CA720_26: l2-cache-controller-26 {
 				compatible = "cache";
@@ -939,6 +985,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x60300>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_27>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -949,6 +996,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_27>;
+			numa-node-id = <13>;
 
 			L2_CA720_27: l2-cache-controller-27 {
 				compatible = "cache";
@@ -966,6 +1014,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x70000>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_28>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -976,6 +1025,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_28>;
+			numa-node-id = <14>;
 
 			L2_CA720_28: l2-cache-controller-28 {
 				compatible = "cache";
@@ -993,6 +1043,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x70100>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_29>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -1003,6 +1054,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_29>;
+			numa-node-id = <14>;
 
 			L2_CA720_29: l2-cache-controller-29 {
 				compatible = "cache";
@@ -1020,6 +1072,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x70200>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_30>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -1030,6 +1083,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_30>;
+			numa-node-id = <15>;
 
 			L2_CA720_30: l2-cache-controller-30 {
 				compatible = "cache";
@@ -1047,6 +1101,7 @@
 			compatible = "arm,armv9", "arm,cortex-a720";
 			reg = <0x0 0x70300>;
 			device_type = "cpu";
+			//next-level-cache = <&L1_CA720_31>;
 			enable-method = "psci";
 			i-cache-size = <0x10000>;
 			i-cache-line-size = <64>;
@@ -1057,6 +1112,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_31>;
+			numa-node-id = <15>;
 
 			L2_CA720_31: l2-cache-controller-31 {
 				compatible = "cache";
@@ -1149,6 +1205,27 @@
 			cache-sets = <1024>;
 			cache-level = <3>;
 		};
+	};
+
+	distance-map {
+    	compatible = "numa-distance-map-v1";
+    	distance-matrix =
+        	< 0 0 10>, < 0 1 20>, < 0 2 20>, < 0 3 20>, < 0 4 20>, < 0 5 20>, < 0 6 20>, < 0 7 20>, < 0 8 20>, < 0 9 20>, < 0 10 20>, < 0 11 20>, < 0 12 20>, < 0 13 20>, < 0 14 20>, < 0 15 20>,
+        	< 1 0 20>, < 1 1 10>, < 1 2 20>, < 1 3 20>, < 1 4 20>, < 1 5 20>, < 1 6 20>, < 1 7 20>, < 1 8 20>, < 1 9 20>, < 1 10 20>, < 1 11 20>, < 1 12 20>, < 1 13 20>, < 1 14 20>, < 1 15 20>,
+        	< 2 0 20>, < 2 1 20>, < 2 2 10>, < 2 3 20>, < 2 4 20>, < 2 5 20>, < 2 6 20>, < 2 7 20>, < 2 8 20>, < 2 9 20>, < 2 10 20>, < 2 11 20>, < 2 12 20>, < 2 13 20>, < 2 14 20>, < 2 15 20>,
+        	< 3 0 20>, < 3 1 20>, < 3 2 20>, < 3 3 10>, < 3 4 20>, < 3 5 20>, < 3 6 20>, < 3 7 20>, < 3 8 20>, < 3 9 20>, < 3 10 20>, < 3 11 20>, < 3 12 20>, < 3 13 20>, < 3 14 20>, < 3 15 20>,
+        	< 4 0 20>, < 4 1 20>, < 4 2 20>, < 4 3 20>, < 4 4 10>, < 4 5 20>, < 4 6 20>, < 4 7 20>, < 4 8 20>, < 4 9 20>, < 4 10 20>, < 4 11 20>, < 4 12 20>, < 4 13 20>, < 4 14 20>, < 4 15 20>,
+        	< 5 0 20>, < 5 1 20>, < 5 2 20>, < 5 3 20>, < 5 4 20>, < 5 5 10>, < 5 6 20>, < 5 7 20>, < 5 8 20>, < 5 9 20>, < 5 10 20>, < 5 11 20>, < 5 12 20>, < 5 13 20>, < 5 14 20>, < 5 15 20>,
+        	< 6 0 20>, < 6 1 20>, < 6 2 20>, < 6 3 20>, < 6 4 20>, < 6 5 20>, < 6 6 10>, < 6 7 20>, < 6 8 20>, < 6 9 20>, < 6 10 20>, < 6 11 20>, < 6 12 20>, < 6 13 20>, < 6 14 20>, < 6 15 20>,
+        	< 7 0 20>, < 7 1 20>, < 7 2 20>, < 7 3 20>, < 7 4 20>, < 7 5 20>, < 7 6 20>, < 7 7 10>, < 7 8 20>, < 7 9 20>, < 7 10 20>, < 7 11 20>, < 7 12 20>, < 7 13 20>, < 7 14 20>, < 7 15 20>,
+        	< 8 0 20>, < 8 1 20>, < 8 2 20>, < 8 3 20>, < 8 4 20>, < 8 5 20>, < 8 6 20>, < 8 7 20>, < 8 8 10>, < 8 9 20>, < 8 10 20>, < 8 11 20>, < 8 12 20>, < 8 13 20>, < 8 14 20>, < 8 15 20>,
+        	< 9 0 20>, < 9 1 20>, < 9 2 20>, < 9 3 20>, < 9 4 20>, < 9 5 20>, < 9 6 20>, < 9 7 20>, < 9 8 20>, < 9 9 10>, < 9 10 20>, < 9 11 20>, < 9 12 20>, < 9 13 20>, < 9 14 20>, < 9 15 20>,
+        	<10 0 20>, <10 1 20>, <10 2 20>, <10 3 20>, <10 4 20>, <10 5 20>, <10 6 20>, <10 7 20>, <10 8 20>, <10 9 20>, <10 10 10>, <10 11 20>, <10 12 20>, <10 13 20>, <10 14 20>, <10 15 20>,
+        	<11 0 20>, <11 1 20>, <11 2 20>, <11 3 20>, <11 4 20>, <11 5 20>, <11 6 20>, <11 7 20>, <11 8 20>, <11 9 20>, <11 10 20>, <11 11 10>, <11 12 20>, <11 13 20>, <11 14 20>, <11 15 20>,
+        	<12 0 20>, <12 1 20>, <12 2 20>, <12 3 20>, <12 4 20>, <12 5 20>, <12 6 20>, <12 7 20>, <12 8 20>, <12 9 20>, <12 10 20>, <12 11 20>, <12 12 10>, <12 13 20>, <12 14 20>, <12 15 20>,
+        	<13 0 20>, <13 1 20>, <13 2 20>, <13 3 20>, <13 4 20>, <13 5 20>, <13 6 20>, <13 7 20>, <13 8 20>, <13 9 20>, <13 10 20>, <13 11 20>, <13 12 20>, <13 13 10>, <13 14 20>, <13 15 20>,
+        	<14 0 20>, <14 1 20>, <14 2 20>, <14 3 20>, <14 4 20>, <14 5 20>, <14 6 20>, <14 7 20>, <14 8 20>, <14 9 20>, <14 10 20>, <14 11 20>, <14 12 20>, <14 13 20>, <14 14 10>, <14 15 20>,
+        	<15 0 20>, <15 1 20>, <15 2 20>, <15 3 20>, <15 4 20>, <15 5 20>, <15 6 20>, <15 7 20>, <15 8 20>, <15 9 20>, <15 10 20>, <15 11 20>, <15 12 20>, <15 13 20>, <15 14 20>, <15 15 10>;
 	};
 
 	extal_clk: extal {
@@ -1535,9 +1612,6 @@
 			interrupts = <GIC_SPI 4807 IRQ_TYPE_LEVEL_HIGH>;
 			i2c-scl-internal-delay-ns = <110>;
 			clocks = <&scmi_clk X5H_CLOCK_ID_I2C0>;
-			dmas = <&scp_dmac0 0x31>, <&scp_dmac0 0x30>,
-			       <&scp_dmac1 0x31>, <&scp_dmac1 0x30>;
-			dma-names = "tx", "rx", "tx", "rx";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -1550,10 +1624,6 @@
 			interrupts = <GIC_SPI 956 IRQ_TYPE_LEVEL_HIGH>;
 			i2c-scl-internal-delay-ns = <110>;
 			clocks = <&scmi_clk X5H_CLOCK_ID_I2C1>;
-			dmas = <&sys_dmac10 0x93>, <&sys_dmac10 0x92>,
-			       <&sys_dmac11 0x93>, <&sys_dmac11 0x92>,
-			       <&sys_dmac12 0x93>, <&sys_dmac12 0x92>;
-			dma-names = "tx", "rx", "tx", "rx", "tx", "rx";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -1565,11 +1635,6 @@
 			reg = <0 0xc06c8000 0 0x40>;
 			interrupts = <GIC_SPI 957 IRQ_TYPE_LEVEL_HIGH>;
 			i2c-scl-internal-delay-ns = <110>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_I2C2>;
-			dmas = <&sys_dmac10 0x95>, <&sys_dmac10 0x94>,
-			       <&sys_dmac11 0x95>, <&sys_dmac11 0x94>,
-			       <&sys_dmac12 0x95>, <&sys_dmac12 0x94>;
-			dma-names = "tx", "rx", "tx", "rx", "tx", "rx";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -1581,11 +1646,6 @@
 			reg = <0 0xc06d0000 0 0x40>;
 			interrupts = <GIC_SPI 958 IRQ_TYPE_LEVEL_HIGH>;
 			i2c-scl-internal-delay-ns = <110>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_I2C3>;
-			dmas = <&sys_dmac10 0x97>, <&sys_dmac10 0x96>,
-                               <&sys_dmac11 0x97>, <&sys_dmac11 0x96>,
-			       <&sys_dmac12 0x97>, <&sys_dmac12 0x96>;
-			dma-names = "tx", "rx", "tx", "rx", "tx", "rx";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -1597,11 +1657,6 @@
 			reg = <0 0xc06d8000 0 0x40>;
 			interrupts = <GIC_SPI 959 IRQ_TYPE_LEVEL_HIGH>;
 			i2c-scl-internal-delay-ns = <110>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_I2C4>;
-			dmas = <&sys_dmac10 0x99>, <&sys_dmac10 0x98>,
-			       <&sys_dmac11 0x99>, <&sys_dmac11 0x98>,
-			       <&sys_dmac12 0x99>, <&sys_dmac12 0x98>;
-			dma-names = "tx", "rx", "tx", "rx", "tx", "rx";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -1613,11 +1668,6 @@
 			reg = <0 0xc06e0000 0 0x40>;
 			interrupts = <GIC_SPI 4064 IRQ_TYPE_LEVEL_HIGH>;
 			i2c-scl-internal-delay-ns = <110>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_I2C5>;
-			dmas = <&sys_dmac10 0x9b>, <&sys_dmac10 0x9a>,
-			       <&sys_dmac11 0x9b>, <&sys_dmac11 0x9a>,
-			       <&sys_dmac12 0x9b>, <&sys_dmac12 0x9a>;
-			dma-names = "tx", "rx", "tx", "rx", "tx", "rx";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -1629,11 +1679,6 @@
 			reg = <0 0xc06e8000 0 0x40>;
 			interrupts = <GIC_SPI 4065 IRQ_TYPE_LEVEL_HIGH>;
 			i2c-scl-internal-delay-ns = <110>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_I2C6>;
-			dmas = <&sys_dmac10 0x9d>, <&sys_dmac10 0x9c>,
-			       <&sys_dmac11 0x9d>, <&sys_dmac11 0x9c>,
-			       <&sys_dmac12 0x9d>, <&sys_dmac12 0x9c>;
-			dma-names = "tx", "rx", "tx", "rx", "tx", "rx";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -1645,11 +1690,6 @@
 			reg = <0 0xc06f0000 0 0x40>;
 			interrupts = <GIC_SPI 4066 IRQ_TYPE_LEVEL_HIGH>;
 			i2c-scl-internal-delay-ns = <110>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_I2C7>;
-			dmas = <&sys_dmac10 0x9f>, <&sys_dmac10 0x9e>,
-			       <&sys_dmac11 0x9f>, <&sys_dmac11 0x9e>,
-			       <&sys_dmac12 0x9f>, <&sys_dmac12 0x9e>;
-			dma-names = "tx", "rx", "tx", "rx", "tx", "rx";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -1661,11 +1701,6 @@
 			reg = <0 0xc06f8000 0 0x40>;
 			interrupts = <GIC_SPI 4067 IRQ_TYPE_LEVEL_HIGH>;
 			i2c-scl-internal-delay-ns = <110>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_I2C8>;
-			dmas = <&sys_dmac10 0xb1>, <&sys_dmac10 0xb0>,
-			       <&sys_dmac11 0xb1>, <&sys_dmac11 0xb0>,
-			       <&sys_dmac12 0xb1>, <&sys_dmac12 0x9e>;
-			dma-names = "tx", "rx", "tx", "rx", "tx", "rx";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -1723,160 +1758,120 @@
 		wwdt0: watchdog@1c100000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c100000 0 0x10000>;
-			interrupts = <GIC_SPI 4142 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt1: watchdog@1c110000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c110000 0 0x10000>;
-			interrupts = <GIC_SPI 4143 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt2: watchdog@1c120000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c120000 0 0x10000>;
-			interrupts = <GIC_SPI 4144 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt3: watchdog@1c130000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c130000 0 0x10000>;
-			interrupts = <GIC_SPI 4145 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt4: watchdog@1c140000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c140000 0 0x10000>;
-			interrupts = <GIC_SPI 4146 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt5: watchdog@1c150000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c150000 0 0x10000>;
-			interrupts = <GIC_SPI 4147 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt6: watchdog@1c160000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c160000 0 0x10000>;
-			interrupts = <GIC_SPI 4148 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt7: watchdog@1c170000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c170000 0 0x10000>;
-			interrupts = <GIC_SPI 4149 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt8: watchdog@1c180000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c180000 0 0x10000>;
-			interrupts = <GIC_SPI 4150 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt9: watchdog@1c190000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c190000 0 0x10000>;
-			interrupts = <GIC_SPI 4151 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt10: watchdog@1c1a0000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c1a0000 0 0x10000>;
-			interrupts = <GIC_SPI 4152 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt11: watchdog@1c1b0000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c1b0000 0 0x10000>;
-			interrupts = <GIC_SPI 4153 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt12: watchdog@1c1c0000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c1c0000 0 0x10000>;
-			interrupts = <GIC_SPI 4154 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt13: watchdog@1c1d0000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c1d0000 0 0x10000>;
-			interrupts = <GIC_SPI 4155 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt14: watchdog@1c1e0000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c1e0000 0 0x10000>;
-			interrupts = <GIC_SPI 4156 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt15: watchdog@1c1f0000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c1f0000 0 0x10000>;
-			interrupts = <GIC_SPI 4157 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt16: watchdog@1c200000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c200000 0 0x10000>;
-			interrupts = <GIC_SPI 4158 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt17: watchdog@1c210000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c210000 0 0x10000>;
-			interrupts = <GIC_SPI 4159 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt18: watchdog@1c220000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c220000 0 0x10000>;
-			interrupts = <GIC_SPI 4160 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
 		wwdt19: watchdog@1c230000 {
 			compatible = "renesas, rcar-gen5-wwdt";
 			reg = <0 0x1c230000 0 0x10000>;
-			interrupts = <GIC_SPI 4161 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "pretimeout";
 			status = "disabled";
 		};
 
@@ -2022,12 +2017,6 @@
 		canfd_0: can@c1420000 {
 			compatible = "renesas,r8a78000-canfd";
 			reg = <0 0xc1420000 0 0x8600>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_CANFD0>,
-				 <&scmi_clk X5H_CLOCK_ID_CLK_CANFD_SCP_MAIN>,
-				 <&can_clk>;
-			clock-names = "fck", "canfd", "can_clk";
-			assigned-clocks = <&can_clk>;
-			assigned-clock-rates = <80000000>;
 			interrupts = <GIC_SPI 4675 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 4677 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 4681 IRQ_TYPE_LEVEL_HIGH>,
@@ -2075,12 +2064,6 @@
 		canfd_1: can@c1520000 {
 			compatible = "renesas,r8a78000-canfd";
 			reg = <0 0xc1520000 0 0x8600>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_CANFD1>,
-				 <&scmi_clk X5H_CLOCK_ID_CLK_CANFD_SCP_MAIN>,
-				 <&can_clk>;
-			clock-names = "fck", "canfd", "can_clk";
-			assigned-clocks = <&can_clk>;
-			assigned-clock-rates = <80000000>;
 			interrupts = <GIC_SPI 4725 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 4728 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 4731 IRQ_TYPE_LEVEL_HIGH>,
@@ -2712,9 +2695,7 @@
 			compatible = "renesas,pwm-r8a78000", "renesas,pwm-rcar";
 			reg = <0 0xc0740000 0 0x10>;
 			#pwm-cells = <2>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_PWM0>,
-				 <&dummy_clk_sgasyncd16>;
-			clock-names = "bus_clk", "counter_clk";
+			clocks = <&dummy_clk_sgasyncd16>;
 			status = "disabled";
 		};
 
@@ -2722,9 +2703,7 @@
 			compatible = "renesas,pwm-r8a78000", "renesas,pwm-rcar";
 			reg = <0 0xc0741000 0 0x10>;
 			#pwm-cells = <2>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_PWM0>,
-				 <&dummy_clk_sgasyncd16>;
-			clock-names = "bus_clk", "counter_clk";
+			clocks = <&dummy_clk_sgasyncd16>;
 			status = "disabled";
 		};
 
@@ -2732,9 +2711,7 @@
 			compatible = "renesas,pwm-r8a78000", "renesas,pwm-rcar";
 			reg = <0 0xc0742000 0 0x10>;
 			#pwm-cells = <2>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_PWM0>,
-				 <&dummy_clk_sgasyncd16>;
-			clock-names = "bus_clk", "counter_clk";
+			clocks = <&dummy_clk_sgasyncd16>;
 			status = "disabled";
 		};
 
@@ -2742,9 +2719,7 @@
 			compatible = "renesas,pwm-r8a78000", "renesas,pwm-rcar";
 			reg = <0 0xc0743000 0 0x10>;
 			#pwm-cells = <2>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_PWM0>,
-				 <&dummy_clk_sgasyncd16>;
-			clock-names = "bus_clk", "counter_clk";
+			clocks = <&dummy_clk_sgasyncd16>;
 			status = "disabled";
 		};
 
@@ -2752,9 +2727,7 @@
 			compatible = "renesas,pwm-r8a78000", "renesas,pwm-rcar";
 			reg = <0 0xc0780000 0 0x10>;
 			#pwm-cells = <2>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_PWM0>,
-				 <&dummy_clk_s0asyncd8>;
-			clock-names = "bus_clk", "counter_clk";
+			clocks = <&dummy_clk_s0asyncd8>;
 			status = "disabled";
 		};
 
@@ -2762,9 +2735,7 @@
 			compatible = "renesas,pwm-r8a78000", "renesas,pwm-rcar";
 			reg = <0 0xc0781000 0 0x10>;
 			#pwm-cells = <2>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_PWM0>,
-				 <&dummy_clk_s0asyncd8>;
-			clock-names = "bus_clk", "counter_clk";
+			clocks = <&dummy_clk_s0asyncd8>;
 			status = "disabled";
 		};
 
@@ -2772,9 +2743,7 @@
 			compatible = "renesas,pwm-r8a78000", "renesas,pwm-rcar";
 			reg = <0 0xc0782000 0 0x10>;
 			#pwm-cells = <2>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_PWM0>,
-				 <&dummy_clk_s0asyncd8>;
-			clock-names = "bus_clk", "counter_clk";
+			clocks = <&dummy_clk_s0asyncd8>;
 			status = "disabled";
 		};
 
@@ -2782,9 +2751,7 @@
 			compatible = "renesas,pwm-r8a78000", "renesas,pwm-rcar";
 			reg = <0 0xc0783000 0 0x10>;
 			#pwm-cells = <2>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_PWM0>,
-				 <&dummy_clk_s0asyncd8>;
-			clock-names = "bus_clk", "counter_clk";
+			clocks = <&dummy_clk_s0asyncd8>;
 			status = "disabled";
 		};
 
@@ -2792,9 +2759,7 @@
 			compatible = "renesas,pwm-r8a78000", "renesas,pwm-rcar";
 			reg = <0 0xc0784000 0 0x10>;
 			#pwm-cells = <2>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_PWM0>,
-				 <&dummy_clk_s0asyncd8>;
-			clock-names = "bus_clk", "counter_clk";
+			clocks = <&dummy_clk_s0asyncd8>;
 			status = "disabled";
 		};
 
@@ -2802,9 +2767,7 @@
 			compatible = "renesas,pwm-r8a78000", "renesas,pwm-rcar";
 			reg = <0 0xc0785000 0 0x10>;
 			#pwm-cells = <2>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_PWM0>,
-				 <&dummy_clk_s0asyncd8>;
-			clock-names = "bus_clk", "counter_clk";
+			clocks = <&dummy_clk_s0asyncd8>;
 			status = "disabled";
 		};
 
@@ -2812,9 +2775,7 @@
 			compatible = "renesas,tpu-r8a78000", "renesas,tpu";
 			reg = <0 0xc0720000 0 0x148>;
 			interrupts = <GIC_SPI 4087 IRQ_TYPE_LEVEL_HIGH>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_TPU0>,
-				 <&dummy_clk_sgasyncd16>;
-			clock-names = "bus_clk", "counter_clk";
+			clocks = <&dummy_clk_sgasyncd16>;
 			#pwm-cells = <3>;
 			status = "disabled";
 		};
@@ -3435,8 +3396,8 @@
 		rtca: rtca@c1394000 {
 			compatible = "renesas,rtc-r8a78000", "renesas,rtc-rcar";
 			reg = <0 0xc1394000 0 0x70>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_RTCA>, <&dummy_tcki>;
-			clock-names = "pclk", "ref_clk";
+			clocks = <&dummy_tcki>;
+			clock-names = "ref_clk";
 			status = "disabled";
 		};
 
@@ -4728,16 +4689,6 @@
 				     <&scmi_clk X5H_CLOCK_ID_XPCS7>;
 			clock-names = "xpcs0", "xpcs1", "xpcs2", "xpcs3",
 						  "xpcs4", "xpcs5", "xpcs6", "xpcs7";
-			resets = <&scmi_reset X5H_RESET_DOMAIN_ID_XPCS0>,
-				<&scmi_reset X5H_RESET_DOMAIN_ID_XPCS1>,
-				<&scmi_reset X5H_RESET_DOMAIN_ID_XPCS2>,
-				<&scmi_reset X5H_RESET_DOMAIN_ID_XPCS3>,
-				<&scmi_reset X5H_RESET_DOMAIN_ID_XPCS4>,
-				<&scmi_reset X5H_RESET_DOMAIN_ID_XPCS5>,
-				<&scmi_reset X5H_RESET_DOMAIN_ID_XPCS6>,
-				<&scmi_reset X5H_RESET_DOMAIN_ID_XPCS7>;
-			reset-names = "pcs0", "pcs1", "pcs2","pcs3",
-				      "pcs4", "pcs5", "pcs6", "pcs7";
 			status = "disabled";
 		};
 
@@ -4749,8 +4700,6 @@
 			dmas = <&scp_dmac0 0x41>, <&scp_dmac0 0x40>,
 				<&scp_dmac1 0x41>, <&scp_dmac1 0x40>;
 			dma-names = "tx", "rx", "tx", "rx";
-			clocks = <&scmi_clk X5H_CLOCK_ID_CLK_MSO_SCP_MAIN>;
-			clock-names = "mso";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -4764,8 +4713,6 @@
 			dmas = <&scp_dmac0 0x43>, <&scp_dmac0 0x42>,
 				<&scp_dmac1 0x43>, <&scp_dmac1 0x42>;
 			dma-names = "tx", "rx", "tx", "rx";
-			clocks = <&scmi_clk X5H_CLOCK_ID_CLK_MSO_SCP_MAIN>;
-			clock-names = "mso";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -4779,8 +4726,6 @@
 			dmas = <&scp_dmac0 0x45>, <&scp_dmac0 0x44>,
 				<&scp_dmac1 0x45>, <&scp_dmac1 0x44>;
 			dma-names = "tx", "rx", "tx", "rx";
-			clocks = <&scmi_clk X5H_CLOCK_ID_CLK_MSO_SCP_MAIN>;
-			clock-names = "mso";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -4794,8 +4739,6 @@
 			dmas = <&scp_dmac0 0x47>, <&scp_dmac0 0x46>,
 				<&scp_dmac1 0x47>, <&scp_dmac1 0x46>;
 			dma-names = "tx", "rx", "tx", "rx";
-			clocks = <&scmi_clk X5H_CLOCK_ID_CLK_MSO_SCP_MAIN>;
-			clock-names = "mso";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -4811,8 +4754,6 @@
 				<&sys_dmac12 0x49>, <&sys_dmac12 0x48>;
 			dma-names = "tx", "rx", "tx", "rx",
 				    "tx", "rx";
-			clocks = <&scmi_clk X5H_CLOCK_ID_CLK_MSO_SCP_MAIN>;
-			clock-names = "mso";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -4828,8 +4769,6 @@
 				<&sys_dmac12 0x4B>, <&sys_dmac12 0x4A>;
 			dma-names = "tx", "rx", "tx", "rx",
 				    "tx", "rx";
-			clocks = <&scmi_clk X5H_CLOCK_ID_CLK_MSO_SCP_MAIN>;
-			clock-names = "mso";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -4845,8 +4784,6 @@
 				<&sys_dmac12 0x4D>, <&sys_dmac12 0x4C>;
 			dma-names = "tx", "rx", "tx", "rx",
 				    "tx", "rx";
-			clocks = <&scmi_clk X5H_CLOCK_ID_CLK_MSO_SCP_MAIN>;
-			clock-names = "mso";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -4862,8 +4799,6 @@
 				<&sys_dmac12 0x4F>, <&sys_dmac12 0x4E>;
 			dma-names = "tx", "rx", "tx", "rx",
 				    "tx", "rx";
-			clocks = <&scmi_clk X5H_CLOCK_ID_CLK_MSO_SCP_MAIN>;
-			clock-names = "mso";
 			#address-cells = <1>;
 			#size-cells = <0>;
 			status = "disabled";
@@ -4875,8 +4810,8 @@
 			reg = <0 0xc1200000 0 0x20104>;
 			interrupts = <GIC_SPI 4602 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 4603 IRQ_TYPE_LEVEL_HIGH>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_CANXL0>,
-				 <&scmi_clk X5H_CLOCK_ID_CLK_CANXL_SCP_MAIN>,
+			clocks = <&scmi_clk X5H_CLOCK_ID_CLK_CANXL_SCP_MAIN>,
+				 <&scmi_clk X5H_CLOCK_ID_CANXL0>,
 				 <&can_clk>;
 			clock-names = "fck", "canxl", "can_clk";
 			assigned-clocks = <&canxl_clk>;
@@ -4891,8 +4826,8 @@
 			reg = <0 0xc1240000 0 0x20104>;
 			interrupts = <GIC_SPI 4604 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 4605 IRQ_TYPE_LEVEL_HIGH>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_CANXL1>,
-				 <&scmi_clk X5H_CLOCK_ID_CLK_CANXL_SCP_MAIN>,
+			clocks = <&scmi_clk X5H_CLOCK_ID_CLK_CANXL_SCP_MAIN>,
+				 <&scmi_clk X5H_CLOCK_ID_CANXL1>,
 				 <&can_clk>;
 			clock-names = "fck", "canxl", "can_clk";
 			assigned-clocks = <&canxl_clk>;
@@ -4960,9 +4895,10 @@
 			interrupts = <GIC_SPI 751 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 745 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 753 IRQ_TYPE_LEVEL_HIGH>,
+				     <GIC_SPI 754 IRQ_TYPE_LEVEL_HIGH>,
+				     <GIC_SPI 755 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 747 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 746 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "msi", "dma", "uncor", "corr", "vendor";
 			interrupt-map-mask = <0 0 0 7>;
 			interrupt-map = <0 0 0 1 &gic GIC_SPI 751 IRQ_TYPE_LEVEL_HIGH
 					 0 0 0 2 &gic GIC_SPI 751 IRQ_TYPE_LEVEL_HIGH
@@ -4970,7 +4906,7 @@
 					 0 0 0 4 &gic GIC_SPI 751 IRQ_TYPE_LEVEL_HIGH>;
 			clocks = <&pcie6_bus_clk>;
 			clock-names = "pcie6_bus";
-			max-link-speed = <4>;
+			max-link-speed = <3>;
 			num-lanes = <2>;
 			channel-id = <0>;
 			status = "disabled";
@@ -4987,12 +4923,13 @@
 			interrupts = <GIC_SPI 752 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 745 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 753 IRQ_TYPE_LEVEL_HIGH>,
+				     <GIC_SPI 754 IRQ_TYPE_LEVEL_HIGH>,
+				     <GIC_SPI 755 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 747 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 746 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "msi", "dma", "uncor", "corr", "vendor";
 			clocks = <&pcie6_bus_clk>;
 			clock-names = "pcie6_bus";
-			max-link-speed = <4>;
+			max-link-speed = <3>;
 			num-lanes = <2>;
 			channel-id = <0>;
 			status = "disabled";
@@ -5015,9 +4952,10 @@
 			interrupts = <GIC_SPI 758 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 748 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 760 IRQ_TYPE_LEVEL_HIGH>,
+				     <GIC_SPI 761 IRQ_TYPE_LEVEL_HIGH>,
+				     <GIC_SPI 762 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 750 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 749 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "msi", "dma", "uncor", "corr", "vendor";
 			interrupt-map-mask = <0 0 0 7>;
 			interrupt-map = <0 0 0 1 &gic GIC_SPI 758 IRQ_TYPE_LEVEL_HIGH
 					 0 0 0 2 &gic GIC_SPI 758 IRQ_TYPE_LEVEL_HIGH
@@ -5042,9 +4980,10 @@
 			interrupts = <GIC_SPI 758 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 748 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 760 IRQ_TYPE_LEVEL_HIGH>,
+				     <GIC_SPI 761 IRQ_TYPE_LEVEL_HIGH>,
+				     <GIC_SPI 762 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 750 IRQ_TYPE_LEVEL_HIGH>,
 				     <GIC_SPI 749 IRQ_TYPE_LEVEL_HIGH>;
-			interrupt-names = "msi", "dma", "uncor", "corr", "vendor";
 			clocks = <&pcie6_bus_clk>;
 			clock-names = "pcie6_bus";
 			max-link-speed = <2>;
@@ -5290,9 +5229,8 @@
 			compatible = "renesas,rcar-gen5-sdhi";
 			reg = <0 0xc0880000 0 0x2000>;
 			interrupts = <GIC_SPI 894 IRQ_TYPE_LEVEL_HIGH>;
-			clocks = <&scmi_clk X5H_CLOCK_ID_SDHI0>,
-				<&scmi_clk X5H_CLOCK_ID_CLK_SD0_PERE_MAIN>;
-			clock-names = "core", "sd_clk";
+			clocks = <&scmi_clk X5H_CLOCK_ID_SDHI0>;
+			clock-names = "core";
 			max-frequency = <200000000>;
 			status = "disabled";
 		};
@@ -5319,7 +5257,7 @@
 			renesas,has-shp;
 			renesas,#read_outstanding = <2>;
 			renesas,#start_reservation = <2>;
-			//power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
+			power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
 			resets = <&scmi_reset X5H_RESET_DOMAIN_ID_VSPI0>,
 				 <&scmi_reset X5H_RESET_DOMAIN_ID_FCPVI0>;
 			reset-names = "vsp", "fcp";
@@ -5348,7 +5286,7 @@
 			renesas,has-shp;
 			renesas,#read_outstanding = <2>;
 			renesas,#start_reservation = <2>;
-			//power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
+			power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
 			resets = <&scmi_reset X5H_RESET_DOMAIN_ID_VSPI1>,
 				 <&scmi_reset X5H_RESET_DOMAIN_ID_FCPVI1>;
 			reset-names = "vsp", "fcp";
@@ -5377,7 +5315,7 @@
 			renesas,has-shp;
 			renesas,#read_outstanding = <2>;
 			renesas,#start_reservation = <2>;
-			//power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
+			power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
 			resets = <&scmi_reset X5H_RESET_DOMAIN_ID_VSPI2>,
 				 <&scmi_reset X5H_RESET_DOMAIN_ID_FCPVI2>;
 			reset-names = "vsp", "fcp";
@@ -5406,7 +5344,7 @@
 			renesas,has-shp;
 			renesas,#read_outstanding = <2>;
 			renesas,#start_reservation = <2>;
-			//power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
+			power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
 			resets = <&scmi_reset X5H_RESET_DOMAIN_ID_VSPI3>,
 				 <&scmi_reset X5H_RESET_DOMAIN_ID_FCPVI3>;
 			reset-names = "vsp", "fcp";
@@ -5428,7 +5366,7 @@
 			renesas,#read_outstanding = <0>;
 			renesas,#start_reservation = <2>;
 			renesas,#burst_access = <0>;
-			//power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
+			power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
 			resets = <&scmi_reset X5H_RESET_DOMAIN_ID_VSPB0>,
 				 <&scmi_reset X5H_RESET_DOMAIN_ID_FCPVB0>;
 			reset-names = "vsp", "fcp";
@@ -5450,7 +5388,7 @@
 			renesas,#read_outstanding = <0>;
 			renesas,#start_reservation = <2>;
 			renesas,#burst_access = <0>;
-			//power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
+			power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
 			resets = <&scmi_reset X5H_RESET_DOMAIN_ID_VSPB1>,
 				 <&scmi_reset X5H_RESET_DOMAIN_ID_FCPVB1>;
 			reset-names = "vsp", "fcp";
@@ -5472,7 +5410,7 @@
 			renesas,#read_outstanding = <0>;
 			renesas,#start_reservation = <2>;
 			renesas,#burst_access = <0>;
-			//power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
+			power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
 			resets = <&scmi_reset X5H_RESET_DOMAIN_ID_VSPB2>,
 				 <&scmi_reset X5H_RESET_DOMAIN_ID_FCPVB2>;
 			reset-names = "vsp", "fcp";
@@ -5494,7 +5432,7 @@
 			renesas,#read_outstanding = <0>;
 			renesas,#start_reservation = <2>;
 			renesas,#burst_access = <0>;
-			//power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
+			power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
 			resets = <&scmi_reset X5H_RESET_DOMAIN_ID_VSPB3>,
 				 <&scmi_reset X5H_RESET_DOMAIN_ID_FCPVB3>;
 			reset-names = "vsp", "fcp";
@@ -5516,7 +5454,7 @@
 			renesas,#read_outstanding = <0>;
 			renesas,#start_reservation = <2>;
 			renesas,#burst_access = <0>;
-			//power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
+			power-domains = <&scmi_devpd X5H_POWER_DOMAIN_ID_VIO4>;
 			resets = <&scmi_reset X5H_RESET_DOMAIN_ID_VSPB4>,
 				 <&scmi_reset X5H_RESET_DOMAIN_ID_FCPVB4>;
 			reset-names = "vsp", "fcp";
@@ -5578,49 +5516,45 @@
 			reg =	<0 0xec500000 0 0x21004>, /* SCU */
 				<0 0xec530000 0 0x140>,  /* ADG */
 				<0 0xec540000 0 0x9a004>, /* SSIU */
-				<0 0xec740000 0 0x1c030>;  /* Audio DMAC peri peri*/
+				<0 0xec740000 0 0x200>;  /* Audio DMAC peri peri*/
 			reg-names = "scu", "adg", "ssiu", "audmapp";
 
-			clocks = <&scmi_clk X5H_CLOCK_ID_ADG0>, <&scmi_clk X5H_CLOCK_ID_SSI0>,
-				 <&scmi_clk X5H_CLOCK_ID_SSI09>, <&scmi_clk X5H_CLOCK_ID_SSI08>,
-				 <&scmi_clk X5H_CLOCK_ID_SSI07>, <&scmi_clk X5H_CLOCK_ID_SSI06>,
-				 <&scmi_clk X5H_CLOCK_ID_SSI05>, <&scmi_clk X5H_CLOCK_ID_SSI04>,
-				 <&scmi_clk X5H_CLOCK_ID_SSI03>, <&scmi_clk X5H_CLOCK_ID_SSI02>,
-				 <&scmi_clk X5H_CLOCK_ID_SSI01>, <&scmi_clk X5H_CLOCK_ID_SSI00>,
-				 <&scmi_clk X5H_CLOCK_ID_SCU0>,
-				 <&scmi_clk X5H_CLOCK_ID_SRC09>, <&scmi_clk X5H_CLOCK_ID_SRC08>,
-				 <&scmi_clk X5H_CLOCK_ID_SRC07>, <&scmi_clk X5H_CLOCK_ID_SRC06>,
-				 <&scmi_clk X5H_CLOCK_ID_SRC05>, <&scmi_clk X5H_CLOCK_ID_SRC04>,
-				 <&scmi_clk X5H_CLOCK_ID_SRC03>, <&scmi_clk X5H_CLOCK_ID_SRC02>,
-				 <&scmi_clk X5H_CLOCK_ID_SRC01>, <&scmi_clk X5H_CLOCK_ID_SRC00>,
-				 <&scmi_clk X5H_CLOCK_ID_SCU01>, <&scmi_clk X5H_CLOCK_ID_SCU00>,
-				 <&scmi_clk X5H_CLOCK_ID_SCU01>, <&scmi_clk X5H_CLOCK_ID_SCU00>,
-				 <&scmi_clk X5H_CLOCK_ID_DVC00>, <&scmi_clk X5H_CLOCK_ID_DVC01>,
-				 <&scmi_clk X5H_CLOCK_ID_APD00>, <&scmi_clk X5H_CLOCK_ID_APD01>,
+			clocks = <&ssi_dummy_clk>,
+				 <&ssi_dummy_clk>, <&ssi_dummy_clk>,
+				 <&ssi_dummy_clk>, <&ssi_dummy_clk>,
+				 <&ssi_dummy_clk>, <&ssi_dummy_clk>,
+				 <&ssi_dummy_clk>, <&ssi_dummy_clk>,
+				 <&ssi_dummy_clk>, <&ssi_dummy_clk>, // of SSI
+				 <&scu_dummy_clk>, <&scu_dummy_clk>,
+				 <&scu_dummy_clk>, <&scu_dummy_clk>,
+				 <&scu_dummy_clk>, <&scu_dummy_clk>,
+				 <&scu_dummy_clk>, <&scu_dummy_clk>,
+				 <&scu_dummy_clk>, <&scu_dummy_clk>, // of SRC
+				 <&scu_dummy_clk>, <&scu_dummy_clk>, // of MIX
+				 <&scu_dummy_clk>, <&scu_dummy_clk>, // of CTU
+				 <&scu_dummy_clk>, <&scu_dummy_clk>, // of DVC
 				 <&audio_clk_a>, <&audio_clk_b>,
 				 <&audio_clk_c>;
-			clock-names = "adg", "ssi-all",
+			clock-names = "ssi-all",
 				      "ssi.9", "ssi.8", "ssi.7", "ssi.6",
 				      "ssi.5", "ssi.4", "ssi.3", "ssi.2",
 				      "ssi.1", "ssi.0",
-				      "scu-all",
 				      "src.9", "src.8", "src.7", "src.6",
 				      "src.5", "src.4", "src.3", "src.2",
 				      "src.1", "src.0",
 				      "mix.1", "mix.0",
 				      "ctu.1", "ctu.0",
 				      "dvc.0", "dvc.1",
-				      "dmapp.0", "dmapp.1",
 				      "clk_a", "clk_b", "clk_c";
 			status = "disabled";
 
 			rcar_sound,dvc {
 				dvc0: dvc-0 {
-					dmas = <&audio_dmac1 0x94>;
+					dmas = <&audio_dmac1 0x01>;
 					dma-names = "tx";
 				};
 				dvc1: dvc-1 {
-					dmas = <&audio_dmac1 0x92>;
+					dmas = <&audio_dmac1 0x0>;
 					dma-names = "tx";
 				};
 			};
@@ -5644,52 +5578,52 @@
 			rcar_sound,src {
 				src0: src-0 {
 					interrupts = <GIC_SPI 916 IRQ_TYPE_LEVEL_HIGH>;
-					dmas = <&audio_dmac0 0x13>, <&audio_dmac1 0x14>;
+					dmas = <&audio_dmac0 0x14>, <&audio_dmac1 0x15>;
 					dma-names = "rx", "tx";
 				};
 				src1: src-1 {
 					interrupts = <GIC_SPI 917 IRQ_TYPE_LEVEL_HIGH>;
-					dmas = <&audio_dmac0 0x11>, <&audio_dmac1 0x12>;
+					dmas = <&audio_dmac0 0x12>, <&audio_dmac1 0x13>;
 					dma-names = "rx", "tx";
 				};
 				src2: src-2 {
 					interrupts = <GIC_SPI 918 IRQ_TYPE_LEVEL_HIGH>;
-					dmas = <&audio_dmac0 0x0F>, <&audio_dmac1 0x10>;
+					dmas = <&audio_dmac0 0x10>, <&audio_dmac1 0x11>;
 					dma-names = "rx", "tx";
 				};
 				src3: src-3 {
 					interrupts = <GIC_SPI 919 IRQ_TYPE_LEVEL_HIGH>;
-					dmas = <&audio_dmac0 0x0D>, <&audio_dmac1 0x0E>;
+					dmas = <&audio_dmac0 0x0E>, <&audio_dmac1 0x0F>;
 					dma-names = "rx", "tx";
 				};
 				src4: src-4 {
 					interrupts = <GIC_SPI 920 IRQ_TYPE_LEVEL_HIGH>;
-					dmas = <&audio_dmac0 0x0B>, <&audio_dmac1 0x0C>;
+					dmas = <&audio_dmac0 0x0C>, <&audio_dmac1 0x0D>;
 					dma-names = "rx", "tx";
 				};
 				src5: src-5 {
 					interrupts = <GIC_SPI 921 IRQ_TYPE_LEVEL_HIGH>;
-					dmas = <&audio_dmac0 0x09>, <&audio_dmac1 0x0A>;
+					dmas = <&audio_dmac0 0x0A>, <&audio_dmac1 0x0B>;
 					dma-names = "rx", "tx";
 				};
 				src6: src-6 {
 					interrupts = <GIC_SPI 922 IRQ_TYPE_LEVEL_HIGH>;
-					dmas = <&audio_dmac0 0x07>, <&audio_dmac1 0x08>;
+					dmas = <&audio_dmac0 0x08>, <&audio_dmac1 0x09>;
 					dma-names = "rx", "tx";
 				};
 				src7: src-7 {
 					interrupts = <GIC_SPI 923 IRQ_TYPE_LEVEL_HIGH>;
-					dmas = <&audio_dmac0 0x05>, <&audio_dmac1 0x06>;
+					dmas = <&audio_dmac0 0x06>, <&audio_dmac1 0x07>;
 					dma-names = "rx", "tx";
 				};
 				src8: src-8 {
 					interrupts = <GIC_SPI 924 IRQ_TYPE_LEVEL_HIGH>;
-					dmas = <&audio_dmac0 0x03>, <&audio_dmac1 0x04>;
+					dmas = <&audio_dmac0 0x04>, <&audio_dmac1 0x05>;
 					dma-names = "rx", "tx";
 				};
 				src9: src-9 {
 					interrupts = <GIC_SPI 925 IRQ_TYPE_LEVEL_HIGH>;
-					dmas = <&audio_dmac0 0x01>, <&audio_dmac1 0x02>;
+					dmas = <&audio_dmac0 0x02>, <&audio_dmac1 0x03>;
 					dma-names = "rx", "tx";
 				};
 			};
