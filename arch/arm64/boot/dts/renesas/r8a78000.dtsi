@@ -212,6 +212,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_0>;
+			numa-node-id = <0x0>;
 
 			L2_CA720_0: l2-cache-controller-0 {
 				compatible = "cache";
@@ -239,6 +240,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_1>;
+			numa-node-id = <0x1>;
 
 			L2_CA720_1: l2-cache-controller-1 {
 				compatible = "cache";
@@ -266,6 +268,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_2>;
+			numa-node-id = <0x2>;
 
 			L2_CA720_2: l2-cache-controller-2 {
 				compatible = "cache";
@@ -293,6 +296,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_3>;
+			numa-node-id = <0x3>;
 
 			L2_CA720_3: l2-cache-controller-3 {
 				compatible = "cache";
@@ -428,6 +432,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_8>;
+			numa-node-id = <0x4>;
 
 			L2_CA720_8: l2-cache-controller-8 {
 				compatible = "cache";
@@ -455,6 +460,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_9>;
+			numa-node-id = <0x5>;
 
 			L2_CA720_9: l2-cache-controller-9 {
 				compatible = "cache";
@@ -482,6 +488,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_10>;
+			numa-node-id = <0x6>;
 
 			L2_CA720_10: l2-cache-controller-10 {
 				compatible = "cache";
@@ -509,6 +516,7 @@
 			// 64KiB(size)/64(line-size)=1024ways/4-way set
 			d-cache-sets = <256>;
 			next-level-cache = <&L2_CA720_11>;
+			numa-node-id = <0x7>;
 
 			L2_CA720_11: l2-cache-controller-11 {
 				compatible = "cache";
